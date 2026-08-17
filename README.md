@@ -1,4 +1,10 @@
-# apnacollege-demo
-This is my first Git Repository
-<br>
-Author - Kritika Rout
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Cloud Portfolio</title>
+</head>
+<body style="font-family: Arial; text-align: center; margin-top: 15%;">
+    <h1>Hello from the Cloud! 🚀</h1>
+    <p>Deployed by an MCA Student on Render.</p>
+</body>
+</html>
